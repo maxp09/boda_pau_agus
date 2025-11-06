@@ -1,0 +1,639 @@
+/* 
+font-family: 'Abel', sans-serif;
+font-family: 'Birthstone Bounce', cursive;
+font-family: 'Imperial Script', cursive;
+font-family: 'Jost', sans-serif;
+font-family: 'MonteCarlo', cursive;
+font-family: 'Pinyon Script', cursive;
+font-family: 'Poiret One', cursive;
+font-family: 'Tiro Devanagari Hindi', serif;
+font-family: 'Updock', cursive;
+*/
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: #ffe6e9;
+}
+
+/* Principal */
+header{
+    color: whitesmoke;
+    text-align: center;
+    place-items: center;
+    background-image: url(../Imagenes/fondo.png);
+    background-size: cover;
+    /* filter: saturate(120%);  */   
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.tit_prin{
+    font-family: 'Imperial Script', cursive;
+    text-shadow: 1px 2px 2px rgba(7, 32, 43,0.6);
+}
+
+header h2{
+    text-shadow: 1px 2px 2px rgba(0,0,0,0.6);
+    font-size: 2rem;
+    text-align: center;
+    font-family: 'Poiret One', cursive;
+    font-weight: 100;
+}
+
+.tit_prin h4{
+    color: #ffe6e9;
+    padding-top: 4.5rem;
+    display: inline-block;
+    font-size: 8rem;
+    font-weight: 100;
+}
+
+header p{
+    position: absolute;
+    color: whitesmoke;
+    font-family: 'Jost', sans-serif;
+    font-size: 1.5rem;
+    text-shadow: 1px 2px 2px rgba(7, 32, 43,0.6);
+    padding: 0 1rem;
+    bottom: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    left: 0;
+    right: 0;
+}
+
+@media (width <= 582px) {
+    .tit_prin h4{
+        font-size: 6rem;
+    }
+}
+
+@media (width <= 440px) {
+    .tit_prin h4{
+        font-size: 4.5rem;
+    }
+    header p{
+        font-size: 20px;
+    }
+    header h2{
+        font-size: 2rem;
+    }
+}
+/* Galeria de fotos */
+#novios{
+    margin-bottom: 1.5rem;
+}
+.galeria{
+    margin: 0 auto;
+    display: flex;
+    width: 95%;
+    height: 430px;
+}
+
+.img_gal{
+    width: 0;
+    flex-grow: 1;
+    object-fit: cover;
+    opacity: .9;
+    transition: .5s ease;
+}
+
+.img_gal:hover {
+    cursor: pointer;
+    width: 300px;
+    opacity: 1;
+    filter: contrast(120%);
+}
+
+#novios h2{
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 4rem;
+    font-family: 'Imperial Script', cursive;
+    font-weight: 100;
+    color: #07202b;
+    text-shadow: 1px 2px 2px rgba(7, 32, 43,0.3);
+}
+
+@media (max-width: 500px){
+    .galeria{
+        height: 250px;
+    }
+    .img_gal:hover{
+        width: 150px;
+    }
+}
+
+@media (width < 414px) {
+    #novios h2{
+        font-size: 3rem;
+    }
+}
+
+
+/* Tarjetas Ceremonia y Fiesta */
+#ceremonia{
+    width: 90%;
+    margin: 1rem auto;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    box-sizing: border-box;
+    font-family: 'Poiret One', cursive;
+}
+
+@media (max-width: 1000px){
+    #ceremonia{
+        grid-template-columns: repeat(1,1fr);
+    }
+}
+
+.card{
+    display: flex;
+    align-items: center;
+    width: 90%;
+    background: white;
+    border-radius: 24px;
+    margin: .5rem auto;
+}
+
+.card img {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    margin-right: 20px;
+    border-radius: inherit;
+}
+
+.btn{
+    text-decoration: none;
+    width: 80px;
+    font-size: 14px;
+    color: #fff;
+    background-color: #07202b;
+    padding: 10px 20px;
+    box-shadow: none;
+    border-radius: 50px 10px;
+    transition : 0.3s;
+    transform: translateY(0);
+    align-items: center;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: 25%;
+}
+
+@media (width <= 520px){
+    .card{
+        flex-direction: column;
+        text-align: center;
+        width: 100%;
+        padding-bottom: 20px;
+        margin: 1.5rem auto;
+    }
+
+    .card img{
+        margin: -25px 0 30px 0;
+        width: 150px;
+        height: 100px;
+        max-width: 1000px;
+    }
+
+    .btn{
+        margin: 0 0 0 0;
+    }
+}
+
+
+
+.btn:hover{
+    transition : 0.3s;
+    padding: 10px 21px;
+    transform : translateY(-0px);
+    background-color: #fff;
+    color: #07202b;
+}
+
+h3{
+    font-size: 1.5rem;
+    color: #07202b;
+}
+
+.fa-champagne-glasses, .fa-church{
+    font-size: 2rem;
+    color: #e39c93;
+}
+
+.card div p{
+    padding-right: 5px;
+    margin: 40px 0;
+    font-family: 'Abel', sans-serif;
+}
+/* Dress Core */
+.dress{
+    background-image: url(../Imagenes/dresscore.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    color: #ffe6e9;
+    font-size: 25px;
+    text-align: center;
+    font-family: 'Poiret One', cursive;
+    margin-bottom: 1rem;
+    padding: 1rem 0;
+    border: 10px solid;
+    border-image-slice: 1;
+    border-left: 0;
+    border-right: 0;
+    border-bottom: 0;
+    border-image-source: linear-gradient(to left,#ffcdd4,#e39c93);
+}
+
+.dress span{
+    font-family: 'Imperial Script', cursive;
+    font-weight: 100;
+    font-size: 3.5rem;
+    letter-spacing: 4px;
+}
+@media (width <= 630px) {
+    .dress{
+        background-image: url(../Imagenes/400modificado.png);
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+    }
+
+}
+
+/* Informacion Tarjeta */
+.tt{
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 4rem;
+    font-family: 'Imperial Script', cursive;
+    font-weight: 100;
+    background-color: #07202b;
+    color: #ffcdd4;
+    border: 10px solid;
+    border-image-slice: 1;
+    border-left: 0;
+    border-right: 0;
+    border-bottom: 0;
+    border-image-source: linear-gradient(to left,#ffcdd4,#e39c93);
+}
+
+#tarjeta{
+    padding: 4rem 0;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+@media(max-width: 924px){
+    #tarjeta{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media (max-width: 624px) {
+    #tarjeta{
+        grid-template-columns: repeat(1,1fr);
+    }
+}
+.tarj{
+    width: 300px;
+    
+    margin: 10px auto;
+    background-color: white;
+    border-radius: 10px;
+    padding-bottom: 20px;
+}
+
+.tit_info{
+    font-family: 'Poiret One', cursive;
+    text-align: center;
+    padding-top: 1rem;
+    color: #07202b;
+    font-size: 1.5rem;
+}
+
+.p_info{
+    font-family: 'Abel', sans-serif;
+    padding: 1.5rem;
+    color: black;
+    height: 380px;
+}
+
+.p_info2{
+    font-family: 'Abel', sans-serif;
+    padding: 1.5rem 1.5rem 0 1.5rem;
+    color: black;
+}
+
+.centrarb{
+    text-align: center;
+}
+
+.btn-t{
+    font-family: 'Poiret One', cursive;
+    text-decoration: none;
+    width: 80px;
+    font-size: 14px;
+    color: #fff;
+    background-color: #07202b;
+    padding: 10px 20px;
+    box-shadow: none;
+    border-radius: 50px 10px;
+    transition : 0.3s;
+    transform: translateY(0);
+    align-items: center;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-t:hover{
+    transition : 0.3s;
+    padding: 10px 20px;
+    transform : translateY(-0px);
+    background-color: #fff;
+    color: #07202b; 
+}
+
+.tarj h3{
+    font-size: 3rem;
+    padding-top: 1.5rem;
+    text-align: center;
+    color: #e39c93;
+}
+
+.tarj h3 .fa-music{
+    padding-bottom: 2rem;
+}
+/* Footer */
+footer{
+    display: flex;
+    align-items: center;
+    height: 200px;
+    text-align: end;
+    font-size: 30px;
+    padding: 64px 4.5rem;
+    color: #07202b;
+    font-family: 'Poiret One', cursive;
+}
+
+footer img{
+    float: left;
+    height: 200px;
+}
+
+footer p{
+    position: absolute;
+    right: 3rem;
+}
+
+@media (width <= 1020px) {
+    footer img{
+        height: 150px;
+    }
+
+    footer p{
+        font-size: 24px;
+    }
+}
+
+@media (width <= 880px) {
+    footer{
+        display: block;
+        text-align: center;
+        height: auto;
+    }
+
+    footer img{
+        float: none;
+    }
+
+    footer p{
+        position: static;
+    }
+}
+
+@media (width <= 450px) {
+    footer img{
+        height: 120px;
+    }
+
+    footer p{
+        font-size: 24px;
+    }
+}
+/* Seccion Temporizador */
+.tempo{
+    text-align: center;
+    color: whitesmoke;
+    margin: 1rem 0;
+    font-family: 'Poiret One', cursive;
+}
+
+.tempo h2{
+    padding-top: 2rem;
+    font-size: 20px;
+    color: #07202b;
+}
+#temporizador{
+    display: flex;
+    justify-content: center;
+    margin: 10px 0;
+    padding-bottom: 2rem;
+}
+
+@media (max-width:450px){
+    #temporizador{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+.simply-section{
+    color: #07202b;
+    margin: 0px 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.simply-amount{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 55px;
+    font-weight: bold;
+    width: 100px;
+    height: 70px;
+    margin-bottom: 10px;
+    font-family: 'Poiret One', cursive;
+}
+
+.simply-word{
+    font-size: 15px;
+    font-weight: bold;
+    font-family: 'Poiret One', cursive;
+}
+/* Instagram */
+#otros{
+    background-color: #07202b;
+    text-align: center;
+    padding-bottom: 60px;
+    border: 10px solid;
+    border-image-slice: 1;
+    border-left: 0;
+    border-right: 0;
+    border-bottom: 0;
+    border-image-source: linear-gradient(to left,#ffcdd4,#e39c93);
+}
+
+.btn-i{
+    font-family: 'Poiret One', cursive;
+    text-decoration: none;
+    width: 80px;
+    font-size: 14px;
+    color: #07202b;
+    background-color: #ffe6e9;
+    padding: 10px 20px;
+    box-shadow: none;
+    border-radius: 50px 10px;
+    transition : 0.3s;
+    transform: translateY(0);
+    align-items: center;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-i:hover{
+    transition : 0.3s;
+    padding: 10px 20px;
+    transform : translateY(-0px);
+    background-color: #07202b;
+    color: #ffe6e9;
+}
+
+#otros h3{
+    font-size: 5rem;
+    padding: 2rem 0;
+    text-align: center;
+    background: -webkit-linear-gradient(#e39c93,#888);
+    background-clip: content-box;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.to{
+    text-align: center;
+    padding: 5rem 0 2rem 0;
+    font-size: 3.5rem;
+    font-family: 'Imperial Script', cursive;
+    font-weight: 100;
+    color: #ffcdd4;
+}
+
+#otros p{
+    color: whitesmoke;
+    font-family: 'Abel', sans-serif;
+}
+
+#otros p span{
+    color: #e39c93;
+}
+/* WhatsApp */
+.check-w{
+    position: fixed;
+    padding: 10px;
+    background-color: #07202b;
+    color: #e39c93;
+    font-size: 30px;
+    cursor: pointer;
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    line-height: 50px;
+    bottom: 30px;
+    right: 30px;
+    text-align: center;
+    font-size: 40px;
+    
+}
+
+#check{
+    display: none;
+}
+
+.back-w{
+    position: fixed;
+    width: 220px;
+    height: 200px;
+    bottom: 110px;
+    right: -300px;
+    background: rgba( 255, 230, 233, 0.25 );
+    box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 );
+    backdrop-filter: blur( 3px );
+    -webkit-backdrop-filter: blur( 3px );
+    border-radius: 25px;
+    transition: all .5s;
+}
+
+#check:checked ~ .back-w{
+    right: 30px;
+}
+
+.f-w{
+    float: left;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.back-w h5{
+    font-family: 'Poiret One', cursive;
+    color: #e39c93;
+    text-align: center;
+    font-size: 30px;
+    height: 60px;
+    line-height: 60px;
+    background-color: #07202b;
+    border-top-right-radius: 25px;
+    border-top-left-radius: 25px;
+}
+
+.hip-n{
+    font-family: 'Jost', sans-serif;
+    line-height: 70px;
+    text-decoration: none;
+    font-size: 20px;
+    color: #07202b;
+}
+
+
+/* Falso Footer */
+.falso-footer{
+    text-align: center;
+    border: 10px solid;
+    border-image-slice: 1;
+    border-left: 0;
+    border-right: 0;
+    border-bottom: 0;
+    border-image-source: linear-gradient(to left,#ffcdd4,#e39c93);
+    height: 130px;
+    background-color: #07202b;
+}
+
+.falso-footer p{
+    padding-top: 2.5rem;
+    color: whitesmoke;
+    font-family: 'Jost', sans-serif;
+}
+
+.falso-footer p span{
+    color: #e43b17;
+}
+/* audio{
+    display: none;
+} */
